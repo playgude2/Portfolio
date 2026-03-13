@@ -31,6 +31,11 @@ const projectImagesMap: Record<string, string[]> = {
   'SwapIt — Smart Matching Platform': [
     '/assests/swapit.jpeg',
   ],
+  'MindMatch — AI Gaming Platform': [
+    '/assests/landing-games.png',
+    '/assests/pregame-character.png',
+    '/assests/ingame-tictactoe.png',
+  ],
 };
 
 function ProjectCard({ project }: { project: typeof projects[number] }) {

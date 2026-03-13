@@ -182,6 +182,16 @@ export const projects: Project[] = [
     category: ["All", "Full-Stack"],
   },
   {
+    title: "MindMatch — AI Gaming Platform",
+    description:
+      "Web-based gaming platform where you play classic board and social games against an AI opponent built on Claude (Anthropic). The AI reacts, taunts, narrates, and adapts its difficulty in real time. Each AI has a distinct character (Aria, Rex, Myst, Jax, Sage) with its own voice and personality. Every session ends with honest coaching from Claude on how to improve.",
+    tech: ["Claude API", "Next.js", "React", "TypeScript", "Anthropic"],
+    github: "https://github.com/playgude2/MindMatch",
+    featured: true,
+    badge: "Featured | AI",
+    category: ["All", "AI/LLM", "Full-Stack"],
+  },
+  {
     title: "SME Finance Copilot — AI Finance Intelligence",
     description:
       "End-to-end AI-powered financial automation platform with invoice OCR, RAG + embeddings, pgvector hybrid search, and Metabase dashboards for cashflow analytics.",
