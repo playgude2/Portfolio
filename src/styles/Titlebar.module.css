@@ -1,0 +1,85 @@
+.titlebar {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: white;
+  background: var(--titlebar-bg);
+  padding: 0 0.75rem;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 0.85rem;
+  border-bottom: 1px solid var(--titlebar-border);
+  flex-shrink: 0;
+}
+
+.icon {
+  margin-right: 0.5rem;
+}
+
+.items {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.menuItem {
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.menuItem:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.title {
+  flex: 1;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.8rem;
+}
+
+.windowButtons {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.minimize,
+.maximize,
+.close {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.minimize {
+  background: #f1fa8c;
+}
+
+.maximize {
+  background: #50fa7b;
+}
+
+.close {
+  background: #ff5555;
+}
+
+.minimize:hover,
+.maximize:hover,
+.close:hover {
+  opacity: 0.8;
+}
+
+@media screen and (max-width: 900px) {
+  .items p {
+    display: none;
+  }
+
+  .title {
+    flex: 4;
+  }
+}

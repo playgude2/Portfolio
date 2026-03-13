@@ -1,0 +1,50 @@
+.sidebar {
+  width: 48px;
+  background: var(--sidebar-bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 1px solid var(--explorer-border);
+  flex-shrink: 0;
+}
+
+.sidebarTop,
+.sidebarBottom {
+  display: flex;
+  flex-direction: column;
+}
+
+.iconContainer {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s;
+}
+
+.iconContainer:hover {
+  background: var(--sidebar-hover-bg);
+  color: rgb(225, 228, 232);
+}
+
+.active {
+  border-left: 2px solid var(--accent-color);
+  color: rgb(225, 228, 232) !important;
+}
+
+.active .icon {
+  color: rgb(225, 228, 232) !important;
+}
+
+.icon {
+  color: rgb(106, 115, 125);
+  font-size: 1.4rem;
+  transition: color 0.2s;
+}
+
+.iconContainer:hover .icon {
+  color: rgb(225, 228, 232);
+}

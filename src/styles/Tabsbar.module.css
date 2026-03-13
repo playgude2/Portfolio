@@ -1,0 +1,31 @@
+.tabs {
+  display: flex;
+  background: var(--tabs-bg);
+  overflow-x: auto;
+  border-bottom: 1px solid var(--tab-border);
+  flex-shrink: 0;
+}
+
+.tabs::-webkit-scrollbar {
+  height: 4px;
+}
+
+.tabs::-webkit-scrollbar-track {
+  background: var(--tabs-bg);
+}
+
+.tabs::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-color);
+}
+
+@media screen and (max-width: 900px) {
+  .tabs {
+    width: 78vw;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .tabs {
+    width: 100vw;
+  }
+}

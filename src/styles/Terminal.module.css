@@ -1,0 +1,116 @@
+.terminal {
+  display: flex;
+  flex-direction: column;
+  height: 28vh;
+  background: var(--terminal-bg);
+  border-top: 1px solid var(--terminal-border);
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--text-color);
+  flex-shrink: 0;
+}
+
+.header {
+  height: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+  border-bottom: 1px solid var(--terminal-border);
+  background: var(--terminal-header-bg);
+  flex-shrink: 0;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-color);
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.closeButton {
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+  color: var(--text-color);
+}
+
+.closeButton:hover {
+  color: #f85149;
+}
+
+.body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.25rem 0;
+  word-wrap: break-word;
+  font-size: 0.85rem;
+}
+
+.body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.body::-webkit-scrollbar-track {
+  background: var(--terminal-bg);
+}
+
+.body::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-color);
+  border-radius: 4px;
+}
+
+.line {
+  padding: 0.15rem 1rem;
+  color: var(--text-color);
+  line-height: 1.5;
+}
+
+.output {
+  color: var(--text-color);
+}
+
+.inputLine {
+  color: var(--accent-color);
+}
+
+.error {
+  color: #f85149;
+}
+
+.form {
+  display: flex;
+  align-items: center;
+  padding: 0.4rem 1rem;
+  border-top: 1px solid var(--terminal-border);
+  background: var(--terminal-bg);
+  flex-shrink: 0;
+}
+
+.prompt {
+  margin-right: 0.5rem;
+  color: var(--accent-color);
+  font-size: 0.85rem;
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: var(--text-color);
+  caret-color: var(--accent-color);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--text-color);
+  opacity: 0.4;
+}
