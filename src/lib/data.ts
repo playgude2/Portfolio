@@ -138,6 +138,16 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
+    title: "MindMatch — AI Gaming Platform",
+    description:
+      "Web-based gaming platform where you play classic board and social games against an AI opponent built on Claude (Anthropic). The AI reacts, taunts, narrates, and adapts its difficulty in real time. Each AI has a distinct character (Aria, Rex, Myst, Jax, Sage) with its own voice and personality. Every session ends with honest coaching from Claude on how to improve.",
+    tech: ["Claude API", "Next.js", "React", "TypeScript", "Anthropic"],
+    github: "https://github.com/playgude2/MindMatch",
+    featured: true,
+    badge: "Featured | AI",
+    category: ["All", "AI/LLM", "Full-Stack"],
+  },
+  {
     title: "WiseInterview — AI Interview Platform",
     description:
       "Open-source AI-powered hiring platform for companies to conduct automated voice-based interviews. Generates interviews from job descriptions using Google Gemini Flash 2.5 and runs conversational voice interviews via Retell AI.",
@@ -180,16 +190,6 @@ export const projects: Project[] = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/playgude2/SwapIt",
     category: ["All", "Full-Stack"],
-  },
-  {
-    title: "MindMatch — AI Gaming Platform",
-    description:
-      "Web-based gaming platform where you play classic board and social games against an AI opponent built on Claude (Anthropic). The AI reacts, taunts, narrates, and adapts its difficulty in real time. Each AI has a distinct character (Aria, Rex, Myst, Jax, Sage) with its own voice and personality. Every session ends with honest coaching from Claude on how to improve.",
-    tech: ["Claude API", "Next.js", "React", "TypeScript", "Anthropic"],
-    github: "https://github.com/playgude2/MindMatch",
-    featured: true,
-    badge: "Featured | AI",
-    category: ["All", "AI/LLM", "Full-Stack"],
   },
   {
     title: "SME Finance Copilot — AI Finance Intelligence",

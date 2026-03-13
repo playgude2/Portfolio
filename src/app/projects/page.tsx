@@ -13,8 +13,9 @@ const projectImagesMap: Record<string, string[]> = {
     '/assests/wise-interview logo.png',
   ],
   'AI Stock — AI-Powered Stock Intelligence': [
-    '/assests/ai stock.png',
-    '/assests/ai stock sector.png',
+    '/assests/stock-signals.png',
+    '/assests/paper-trading.png',
+    '/assests/trade-dialog.png',
   ],
   'SME Finance Copilot — AI Finance Intelligence': [
     '/assests/sfc.png',
