@@ -37,6 +37,29 @@ const projectImagesMap: Record<string, string[]> = {
     '/assests/pregame-character.png',
     '/assests/ingame-tictactoe.png',
   ],
+  'StegoIdentity — Steganographic Identity System': [
+    '/assests/stego/01-landing-hero.png',
+    '/assests/stego/02-landing-cards.png',
+    '/assests/stego/04-issue-avatar-chosen.png',
+    '/assests/stego/05-issue-form-filled.png',
+    '/assests/stego/06-issue-selfie-mode.png',
+    '/assests/stego/07-scan-verified.png',
+    '/assests/stego/08-verify-face-match.png',
+  ],
+  'VaultPass — Blockchain Certificate Platform': [
+    '/assests/vaultpass/sign-in.png',
+    '/assests/vaultpass/dashboard-issuer.png',
+    '/assests/vaultpass/register-item.png',
+    '/assests/vaultpass/items-grid.png',
+    '/assests/vaultpass/qr-code-modal.png',
+    '/assests/vaultpass/certificate-verified.png',
+    '/assests/vaultpass/certificate-custody.png',
+    '/assests/vaultpass/certificate-ownership.png',
+    '/assests/vaultpass/blockchain-explorer.png',
+    '/assests/vaultpass/blockchain-detail.png',
+    '/assests/vaultpass/transfer-modal.png',
+    '/assests/vaultpass/pending-transfers.png',
+  ],
 };
 
 function ProjectCard({ project }: { project: typeof projects[number] }) {

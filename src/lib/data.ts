@@ -75,7 +75,7 @@ export const experiences: Experience[] = [
     role: "Senior Backend Developer",
     company: "Information Data Systems (IDS)",
     type: "Remote",
-    duration: "Present",
+    duration: "Feb 2026 – Present",
     highlights: [
       "Built a blockchain-based identity solution leveraging Self-Sovereign Identity (SSI) principles",
       "Designed and developed scalable backend services using NestJS and PostgreSQL",
@@ -85,16 +85,16 @@ export const experiences: Experience[] = [
     tags: ["NestJS", "PostgreSQL", "Docker", "AWS EC2", "S3", "Blockchain", "SSI"],
   },
   {
-    role: "Full-Stack Developer",
-    company: "Freelance",
+    role: "Full Stack Engineer",
+    company: "DSystems",
     type: "Remote",
-    duration: "Sept 2025 – Present",
+    duration: "Jan 2024 – Present",
     highlights: [
-      "Scalable backend services with NestJS, JWT auth, RBAC",
-      "React.js frontends with reusable components",
-      "Docker containerization, GitHub Actions CI/CD",
+      "Built scalable and secure web applications using React.js, Node.js, and Nest.js with a focus on clean, efficient code",
+      "Designed and optimized RESTful APIs to support platform functionality, reducing API response time by 25%",
+      "Developed CI/CD pipelines with Docker and Jenkins to streamline deployment processes",
     ],
-    tags: ["NestJS", "React.js", "Docker", "GitHub Actions"],
+    tags: ["React.js", "Node.js", "NestJS", "Docker", "Jenkins", "CI/CD"],
   },
   {
     role: "Backend Developer",
@@ -102,24 +102,12 @@ export const experiences: Experience[] = [
     type: "Remote",
     duration: "Jun 2025 – Aug 2025",
     highlights: [
-      "Built REST APIs with NestJS/Express and Python",
-      "Self-Sovereign Identity (SSI) with blockchain Verifiable Credentials",
-      "AI image generation pipelines with Stable Diffusion (Hugging Face)",
-      "Deployed microservices on AWS and GCP",
+      "Built REST APIs using NestJS, Express, and Python for core platform services",
+      "Implemented Self-Sovereign Identity (SSI) with blockchain-based Verifiable Credentials",
+      "Built AI image generation pipelines using Stable Diffusion via Hugging Face",
+      "Deployed and managed microservices on AWS and GCP",
     ],
     tags: ["NestJS", "Python", "Stable Diffusion", "AWS", "GCP", "SSI", "Blockchain"],
-  },
-  {
-    role: "Full-Stack Developer",
-    company: "Freelance",
-    type: "Remote",
-    duration: "Jan 2024 – May 2025",
-    highlights: [
-      "Refactored NestJS backend services for performance",
-      "SQL query optimization (indexing, ORM tuning)",
-      "Google Cloud Scheduler for background jobs",
-    ],
-    tags: ["NestJS", "SQL", "GCP", "Performance"],
   },
   {
     role: "Software Engineer",
@@ -127,25 +115,24 @@ export const experiences: Experience[] = [
     type: "Hybrid",
     duration: "Sept 2021 – Aug 2023",
     highlights: [
-      "Hyperledger Indy SSI: credential issuance, schema creation, wallet management",
-      "Improved SQL performance by 40% via indexing and ORM tuning",
-      "Event-driven microservices with NATS",
-      "Keycloak, OAuth2, JWT auth integration",
+      "Developed and optimized RESTful APIs with Node.js and Nest.js",
+      "Built scalable solutions with PostgreSQL and MongoDB for efficient data management",
+      "Contributed to blockchain-based decentralized identity solutions leveraging Hyperledger Indy",
     ],
-    tags: ["NestJS", "PostgreSQL", "Hyperledger Indy", "NATS", "Keycloak"],
+    tags: ["Node.js", "NestJS", "PostgreSQL", "MongoDB", "Hyperledger Indy", "Blockchain"],
   },
 ];
 
 export const projects: Project[] = [
   {
-    title: "MindMatch — AI Gaming Platform",
+    title: "StegoIdentity — Steganographic Identity System",
     description:
-      "Web-based gaming platform where you play classic board and social games against an AI opponent built on Claude (Anthropic). The AI reacts, taunts, narrates, and adapts its difficulty in real time. Each AI has a distinct character (Aria, Rex, Myst, Jax, Sage) with its own voice and personality. Every session ends with honest coaching from Claude on how to improve.",
-    tech: ["Claude API", "Next.js", "React", "TypeScript", "Anthropic"],
-    github: "https://github.com/playgude2/MindMatch",
+      "Embeds W3C Verifiable Credentials invisibly inside images via LSB steganography. Supports selfie and avatar issuance with FaceNet biometric matching, Ed25519 signatures, AES-256-GCM encryption, and selective disclosure proof requests — fully stateless, no database.",
+    tech: ["Python", "FastAPI", "Next.js", "FaceNet", "Ed25519", "AES-256-GCM"],
+    github: "https://github.com/playgude2/stego-identity-system",
     featured: true,
-    badge: "Featured | AI",
-    category: ["All", "AI/LLM", "Full-Stack"],
+    badge: "Featured | Blockchain",
+    category: ["All", "Blockchain", "AI/LLM", "Full-Stack"],
   },
   {
     title: "WiseInterview — AI Interview Platform",
@@ -166,6 +153,22 @@ export const projects: Project[] = [
     featured: true,
     badge: "Featured",
     category: ["All", "AI/LLM", "Tools"],
+  },
+  {
+    title: "VaultPass — Blockchain Certificate Platform",
+    description:
+      "Issues tamper-proof digital certificates for luxury items on Polygon mainnet. Built on the SSI Trust Triangle with per-issuer Ed25519 keys, did:key DIDs, W3C Verifiable Credentials, on-chain issuer registry, revocation, QR-based verification, and PDF certificate exports — no crypto wallet required.",
+    tech: ["TypeScript", "Solidity", "Polygon", "Ed25519", "W3C VC", "did:key"],
+    github: "https://github.com/playgude2/VaultPass",
+    category: ["All", "Blockchain", "Full-Stack"],
+  },
+  {
+    title: "MindMatch — AI Gaming Platform",
+    description:
+      "Web-based gaming platform where you play classic board and social games against an AI opponent built on Claude (Anthropic). The AI reacts, taunts, narrates, and adapts its difficulty in real time. Each AI has a distinct character (Aria, Rex, Myst, Jax, Sage) with its own voice and personality. Every session ends with honest coaching from Claude on how to improve.",
+    tech: ["Claude API", "Next.js", "React", "TypeScript", "Anthropic"],
+    github: "https://github.com/playgude2/MindMatch",
+    category: ["All", "AI/LLM", "Full-Stack"],
   },
   {
     title: "Stock Sentinel — Intraday Stock Alert System",
