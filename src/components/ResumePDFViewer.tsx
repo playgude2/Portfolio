@@ -68,7 +68,7 @@ export default function ResumePDFViewer() {
         }}
       >
         <Document
-          file="/Pranav_Laygude_Resume.pdf"
+          file="/Pranav_Laygude_UK.pdf"
           onLoadSuccess={onDocumentLoadSuccess}
           loading={
             <div style={{ color: '#fff', padding: '2rem', fontFamily: "'JetBrains Mono', monospace", fontSize: '0.85rem' }}>
@@ -78,7 +78,7 @@ export default function ResumePDFViewer() {
           error={
             <div style={{ color: '#fff', padding: '2rem', fontFamily: "'JetBrains Mono', monospace", fontSize: '0.85rem' }}>
               Failed to load PDF.{' '}
-              <a href="/Pranav_Laygude_Resume.pdf" target="_blank" rel="noopener noreferrer" style={{ color: '#58a6ff' }}>
+              <a href="/Pranav_Laygude_UK.pdf" target="_blank" rel="noopener noreferrer" style={{ color: '#58a6ff' }}>
                 Open in new tab
               </a>
             </div>

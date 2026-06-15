@@ -72,10 +72,23 @@ export const skillGroups: SkillGroup[] = [
 
 export const experiences: Experience[] = [
   {
-    role: "Senior Backend Developer",
+    role: "Senior Software Developer",
     company: "Information Data Systems (IDS)",
-    type: "Remote",
-    duration: "Feb 2026 – Present",
+    type: "Full-Time, Remote",
+    duration: "May 2026 – Present",
+    highlights: [
+      "Leading development of scalable backend services and AI-powered features using NestJS, PostgreSQL, and LLM integrations",
+      "Architecting and implementing cloud-native solutions on AWS with Docker containerisation and CI/CD pipelines",
+      "Driving blockchain-based identity solutions using Self-Sovereign Identity (SSI) principles and W3C Verifiable Credentials",
+      "Collaborating with cross-functional teams to define technical roadmaps and ensure high-quality, maintainable codebases",
+    ],
+    tags: ["NestJS", "PostgreSQL", "AWS", "Docker", "CI/CD", "LLMs", "SSI", "Blockchain"],
+  },
+  {
+    role: "Senior Software Developer",
+    company: "Information Data Systems (IDS)",
+    type: "Contract, Remote",
+    duration: "Feb 2026 – Apr 2026",
     highlights: [
       "Built a blockchain-based identity solution leveraging Self-Sovereign Identity (SSI) principles",
       "Designed and developed scalable backend services using NestJS and PostgreSQL",
@@ -88,7 +101,7 @@ export const experiences: Experience[] = [
     role: "Full Stack Engineer",
     company: "DSystems",
     type: "Remote",
-    duration: "Jan 2024 – Present",
+    duration: "Jan 2024 – Feb 2026",
     highlights: [
       "Built scalable and secure web applications using React.js, Node.js, and Nest.js with a focus on clean, efficient code",
       "Designed and optimized RESTful APIs to support platform functionality, reducing API response time by 25%",

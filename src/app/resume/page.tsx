@@ -24,8 +24,8 @@ export default function ResumePage() {
           My <span style={{ color: 'var(--accent-color)' }}>Resume</span>
         </h1>
         <a
-          href="/Pranav_Laygude_Resume.pdf"
-          download="Pranav_Laygude_Resume.pdf"
+          href="/Pranav_Laygude_UK.pdf"
+          download="Pranav_Laygude_UK.pdf"
           style={{
             display: 'flex',
             alignItems: 'center',
