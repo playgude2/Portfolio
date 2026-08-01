@@ -138,6 +138,25 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
+    title: "Slate Studio — AI Whiteboard Explainer Videos",
+    description:
+      "Turns a single line of text into a narrated, hand-drawn whiteboard explainer video. Three coordinated Claude Opus 5 agents write the script, solve the diagram geometry and design every icon; ElevenLabs speech alignment drives word-level draw-on timing, and Remotion renders the same composition in the browser preview and the headless MP4 export. Layout is closed-form and deterministic — no diffusion models, no force simulation, no per-frame LLM calls.",
+    tech: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Claude Opus 5",
+      "Remotion 4",
+      "ElevenLabs",
+      "Drizzle ORM",
+      "Zod",
+    ],
+    github: "https://github.com/playgude2/slate-studio",
+    featured: true,
+    badge: "Featured | AI Video",
+    category: ["All", "AI/LLM", "Full-Stack", "Tools"],
+  },
+  {
     title: "StegoIdentity — Steganographic Identity System",
     description:
       "Embeds W3C Verifiable Credentials invisibly inside images via LSB steganography. Supports selfie and avatar issuance with FaceNet biometric matching, Ed25519 signatures, AES-256-GCM encryption, and selective disclosure proof requests — fully stateless, no database.",

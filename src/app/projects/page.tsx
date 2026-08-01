@@ -6,6 +6,12 @@ import { projects } from '@/lib/data';
 import { VscGithubAlt, VscLinkExternal, VscChevronLeft, VscChevronRight } from 'react-icons/vsc';
 
 const projectImagesMap: Record<string, string[]> = {
+  'Slate Studio — AI Whiteboard Explainer Videos': [
+    '/assests/slate/01-hero.jpg',
+    '/assests/slate/02-how-it-works.jpg',
+    '/assests/slate/03-demo-player.jpg',
+    '/assests/slate/04-built-to-explain.jpg',
+  ],
   'WiseInterview — AI Interview Platform': [
     '/assests/WiseInterview.jpeg',
     '/assests/wise interview.png',
