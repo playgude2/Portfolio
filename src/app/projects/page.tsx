@@ -6,6 +6,12 @@ import { projects } from '@/lib/data';
 import { VscGithubAlt, VscLinkExternal, VscChevronLeft, VscChevronRight } from 'react-icons/vsc';
 
 const projectImagesMap: Record<string, string[]> = {
+  'CodeStack — Multi-Tenant Coding Education Platform': [
+    '/assests/codestack/01-landing.jpg',
+    '/assests/codestack/02-student-dashboard.jpg',
+    '/assests/codestack/03-progress-stats.jpg',
+    '/assests/codestack/04-problem-workspace.jpg',
+  ],
   'Slate Studio — AI Whiteboard Explainer Videos': [
     '/assests/slate/01-hero.jpg',
     '/assests/slate/02-how-it-works.jpg',
