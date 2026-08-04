@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
-import { Github, Star } from "lucide-react";
+import { ExternalLink, Github, Star } from "lucide-react";
 import { projects } from "@/lib/data";
 
 const filters = ["All", "AI/LLM", "Blockchain", "Full-Stack", "Tools"];
@@ -120,6 +120,17 @@ export default function Projects() {
                       >
                         <Github size={16} />
                         Code
+                      </a>
+                    )}
+                    {project.live && (
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-white transition-colors"
+                      >
+                        <ExternalLink size={16} />
+                        Live Demo
                       </a>
                     )}
                   </div>

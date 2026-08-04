@@ -28,6 +28,7 @@ export interface Project {
   description: string;
   tech: string[];
   github?: string;
+  live?: string;
   featured?: boolean;
   badge?: string;
   category: string[];

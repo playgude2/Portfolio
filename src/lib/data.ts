@@ -138,6 +138,27 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
+    title: "CodeStack — Multi-Tenant Coding Education Platform",
+    description:
+      "LeetCode-style platform where universities run their own isolated tenant: professors author problems, students submit code, and staff grade the results. Submissions are judged asynchronously by BullMQ workers against a self-hosted Piston sandbox, with verdicts streamed live over Socket.IO and a REST polling fallback. Access is governed by an eight-layer permission model — role hierarchy, org grants, SuperAdmin overrides and feature flags — with per-org seat and classroom quotas enforced transactionally.",
+    tech: [
+      "NestJS",
+      "React 19",
+      "TypeScript",
+      "PostgreSQL",
+      "TypeORM",
+      "BullMQ",
+      "Redis",
+      "Socket.IO",
+      "Piston",
+    ],
+    github: "https://github.com/codestackrepo/Codestack",
+    live: "https://codestackweb-production.up.railway.app/",
+    featured: true,
+    badge: "Featured | EdTech Platform",
+    category: ["All", "Full-Stack", "Tools"],
+  },
+  {
     title: "Slate Studio — AI Whiteboard Explainer Videos",
     description:
       "Turns a single line of text into a narrated, hand-drawn whiteboard explainer video. Three coordinated Claude Opus 5 agents write the script, solve the diagram geometry and design every icon; ElevenLabs speech alignment drives word-level draw-on timing, and Remotion renders the same composition in the browser preview and the headless MP4 export. Layout is closed-form and deterministic — no diffusion models, no force simulation, no per-frame LLM calls.",

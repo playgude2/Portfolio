@@ -254,38 +254,40 @@ function ProjectCard({ project }: { project: typeof projects[number] }) {
           ))}
         </div>
 
-        {project.github && (
+        {(project.github || project.live) && (
           <div style={{ display: 'flex', gap: '0.75rem', marginTop: 'auto', paddingTop: '0.25rem' }}>
+            {project.github && (
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '0.35rem',
+                  color: 'var(--accent-color)',
+                  fontSize: '0.85rem',
+                }}
+              >
+                <VscGithubAlt size={15} />
+                Source
+              </a>
+            )}
             <a
-              href={project.github}
+              href={project.live ?? project.github}
               target="_blank"
               rel="noopener noreferrer"
               style={{
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.35rem',
-                color: 'var(--accent-color)',
+                color: project.live ? 'var(--accent-color)' : 'var(--text-color)',
                 fontSize: '0.85rem',
-              }}
-            >
-              <VscGithubAlt size={15} />
-              Source
-            </a>
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '0.35rem',
-                color: 'var(--text-color)',
-                fontSize: '0.85rem',
-                opacity: 0.5,
+                opacity: project.live ? 1 : 0.5,
               }}
             >
               <VscLinkExternal size={13} />
-              View
+              {project.live ? 'Live Demo' : 'View'}
             </a>
           </div>
         )}
