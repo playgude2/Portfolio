@@ -7,6 +7,7 @@ import {
   VscSettings,
   VscMail,
   VscGithubAlt,
+  VscGitPullRequest,
   VscCode,
   VscFiles,
 } from 'react-icons/vsc';
@@ -14,6 +15,7 @@ import styles from '@/styles/Sidebar.module.css';
 
 const sidebarTopItems = [
   { Icon: VscFiles, path: '/', title: 'Explorer' },
+  { Icon: VscGitPullRequest, path: '/open-source', title: 'Open Source' },
   { Icon: VscGithubAlt, path: '/projects', title: 'Projects' },
   { Icon: VscCode, path: '/skills', title: 'Skills' },
   { Icon: VscMail, path: '/contact', title: 'Contact' },

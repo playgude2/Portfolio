@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect } from 'react';
 import { VscChromeClose, VscTerminal } from 'react-icons/vsc';
+import { experiences, openSource, projects, skillGroups } from '@/lib/data';
 import styles from '@/styles/Terminal.module.css';
 
 interface TerminalProps {
@@ -32,6 +33,7 @@ const Terminal = ({ onToggle }: TerminalProps) => {
         { content: 'about              Show info about me', type: 'output' },
         { content: 'skills             List my tech stack', type: 'output' },
         { content: 'experience         Show work experience', type: 'output' },
+        { content: 'opensource         List open-source contributions', type: 'output' },
         { content: 'projects           List projects', type: 'output' },
         { content: 'contact            Show contact info', type: 'output' },
         { content: 'theme <name>       Change VSCode theme', type: 'output' },
@@ -43,36 +45,31 @@ const Terminal = ({ onToggle }: TerminalProps) => {
       ];
     } else if (cmd === 'about') {
       return [
-        { content: "Hi! I'm Pranav Laygude, a Full-Stack & Backend Developer from Pune, India.", type: 'output' },
-        { content: '4+ years building AI-driven, scalable systems with Node.js, React, NestJS.', type: 'output' },
+        { content: "Hi! I'm Pranav Laygude, a backend engineer from Pune, India.", type: 'output' },
+        { content: 'I build backend systems for digital identity and verifiable credentials with TypeScript, NestJS and PostgreSQL.', type: 'output' },
+        { content: 'I contribute to Credo and the OpenWallet Foundation Labs libraries.', type: 'output' },
         { content: 'MSc Software Engineering from Cardiff University, UK.', type: 'output' },
       ];
     } else if (cmd === 'skills') {
-      return [
-        { content: 'Languages:   TypeScript, JavaScript, Python', type: 'output' },
-        { content: 'Backend:     Node.js, NestJS, Express.js, FastAPI', type: 'output' },
-        { content: 'Frontend:    React.js, Next.js, HTML5, CSS3', type: 'output' },
-        { content: 'AI/LLM:      Claude, ChatGPT, Gemini, RAG Pipelines', type: 'output' },
-        { content: 'Databases:   PostgreSQL, MongoDB, MySQL, Redis', type: 'output' },
-        { content: 'DevOps:      Docker, AWS, GCP, GitHub Actions', type: 'output' },
-        { content: 'Blockchain:  Hyperledger Indy, Ethereum, IPFS', type: 'output' },
-      ];
+      return skillGroups.map(({ category, skills }) => ({
+        content: `${category}: ${skills.join(', ')}`,
+        type: 'output',
+      }));
     } else if (cmd === 'experience') {
-      return [
-        { content: '▶ Senior Backend Developer @ IDS  (Present)', type: 'output' },
-        { content: '▶ Full-Stack Developer @ Freelance  (Sept 2025–Present)', type: 'output' },
-        { content: '▶ Backend Developer @ Soulverse  (Jun–Aug 2025)', type: 'output' },
-        { content: '▶ Full-Stack Developer @ Freelance  (Jan 2024–May 2025)', type: 'output' },
-        { content: '▶ Software Engineer @ AyanWorks  (Sept 2021–Aug 2023)', type: 'output' },
-      ];
+      return experiences.map(({ role, company, duration }) => ({
+        content: `▶ ${company ? `${role} @ ${company}` : role} (${duration})`,
+        type: 'output',
+      }));
+    } else if (cmd === 'opensource') {
+      return openSource.map(({ title, project, status }) => ({
+        content: `▶ ${title} (${project}, ${status})`,
+        type: 'output',
+      }));
     } else if (cmd === 'projects') {
-      return [
-        { content: '1. WiseInterview — AI Interview Platform (Open Source)', type: 'output' },
-        { content: '2. AI Stock — AI-Powered Stock Intelligence', type: 'output' },
-        { content: '3. Stock Sentinel — Intraday Stock Alert System', type: 'output' },
-        { content: '4. KidsConnect — Legal Data Management Desktop App', type: 'output' },
-        { content: '5. SME Finance Copilot — AI Finance Intelligence', type: 'output' },
-      ];
+      return projects.map(({ title }, index) => ({
+        content: `${index + 1}. ${title}`,
+        type: 'output',
+      }));
     } else if (cmd === 'contact') {
       return [
         { content: 'Email:    123pranavlaygude@gmail.com', type: 'output' },
@@ -106,7 +103,8 @@ const Terminal = ({ onToggle }: TerminalProps) => {
     } else if (cmd === 'ls') {
       return [
         { content: 'home.tsx     about.html     experience.css', type: 'output' },
-        { content: 'skills.js    projects.json  contact.md', type: 'output' },
+        { content: 'open-source.md  skills.js  projects.json', type: 'output' },
+        { content: 'contact.md', type: 'output' },
       ];
     } else if (cmd === 'pwd') {
       return [{ content: '/home/pranav/portfolio', type: 'output' }];

@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { socialLinks } from '@/lib/data';
 
 const eduList = [
@@ -32,17 +33,27 @@ export default function AboutPage() {
       <div style={{ marginBottom: '2rem', lineHeight: 1.8, opacity: 0.9, fontSize: '0.95rem' }}>
         <p style={{ marginBottom: '1rem' }}>
           Hi! I&apos;m <strong style={{ color: 'var(--accent-color)' }}>Pranav Laygude</strong>, a
-          Full-Stack &amp; Backend Developer with 4+ years of experience building AI-driven,
-          scalable systems. I specialize in Node.js, React, NestJS, and cutting-edge AI integrations.
+          backend engineer with 4+ years of experience, based in Pune, India. I build backend systems
+          for digital identity and verifiable credentials with TypeScript, NestJS and PostgreSQL.
         </p>
         <p style={{ marginBottom: '1rem' }}>
-          I hold an <strong>MSc in Software Engineering</strong> from Cardiff University, UK (Merit)
-          and a <strong>BE in Computer Engineering</strong> from Pune University (Distinction).
+          I contribute to Credo and the OpenWallet Foundation Labs libraries. My merged work includes
+          a package for W3C Bitstring Status List, the ecdsa-jcs-2019 Data Integrity cryptosuite, and
+          checks on the certificates that sign SD-JWT VC and mdoc status lists.{' '}
+          <Link href="/open-source" style={{ color: 'var(--accent-color)' }}>
+            See my open-source work
+          </Link>
+          .
+        </p>
+        <p style={{ marginBottom: '1rem' }}>
+          At Information Data Systems (IDS), I built the backend for a blockchain-based
+          Self-Sovereign Identity (SSI) platform, with REST APIs for issuing, verifying and revoking
+          W3C Verifiable Credentials. Earlier, at AyanWorks, I contributed to CREDEBL, an open-source
+          identity platform now under LF Decentralized Trust.
         </p>
         <p>
-          My work spans blockchain-based identity systems (Self-Sovereign Identity), AI-powered
-          platforms, real-time data systems, and microservices architectures. I&apos;ve worked across
-          companies in India and the UK, delivering high-impact solutions.
+          I hold an <strong>MSc in Software Engineering</strong> from Cardiff University, UK (Merit)
+          and a <strong>BE in Computer Engineering</strong> from Pune University (Distinction).
         </p>
       </div>
 

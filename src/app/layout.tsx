@@ -8,10 +8,14 @@ const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains",
 });
 
+const title = "Pranav Laygude | Digital Identity Backend Engineer";
+const description =
+  "Backend engineer building digital identity and verifiable credential systems with TypeScript and NestJS. Contributor to Credo and OpenWallet Foundation Labs.";
+
 export const metadata = {
-  title: "Pranav Laygude | Full-Stack Developer",
-  description:
-    "Full-Stack & Backend Developer with 4+ years of experience building AI-driven, scalable systems.",
+  title,
+  description,
+  openGraph: { title, description },
 };
 
 export default function RootLayout({

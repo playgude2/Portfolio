@@ -23,6 +23,17 @@ export interface Experience {
   tags: string[];
 }
 
+export interface OpenSourceContribution {
+  project: string;
+  organisation: string;
+  title: string;
+  description: string;
+  url: string;
+  status: "Merged" | "In review";
+  date: string;
+  tags: string[];
+}
+
 export interface Project {
   title: string;
   description: string;

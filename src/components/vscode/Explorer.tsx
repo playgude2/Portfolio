@@ -17,6 +17,7 @@ const explorerItems: ExplorerItem[] = [
   { name: 'home.tsx', path: '/', icon: '/logos/react_icon.svg' },
   { name: 'about.html', path: '/about', icon: '/logos/html_icon.svg' },
   { name: 'experience.css', path: '/experience', icon: '/logos/css_icon.svg' },
+  { name: 'open-source.md', path: '/open-source', icon: '/logos/markdown_icon.svg' },
   { name: 'skills.js', path: '/skills', icon: '/logos/js_icon.svg' },
   { name: 'projects.json', path: '/projects', icon: '/logos/json_icon.svg' },
   { name: 'contact.md', path: '/contact', icon: '/logos/markdown_icon.svg' },
