@@ -13,23 +13,39 @@ export default function Home() {
       </h1>
 
       <h2 style={{ fontSize: '1.4rem', fontWeight: 400, marginBottom: '1.5rem', opacity: 0.8 }}>
-        Full-Stack &amp; Backend Developer
+        Backend Engineer, Digital Identity
       </h2>
 
       <p style={{ maxWidth: '540px', lineHeight: 1.7, marginBottom: '2rem', opacity: 0.85, fontSize: '0.95rem' }}>
-        Building AI-driven, scalable systems with{' '}
-        <span style={{ color: 'var(--accent-color)' }}>4+ years</span> of expertise in Node.js,
-        React, NestJS, and cutting-edge AI integrations. Based in{' '}
+        I build backend systems for{' '}
+        <span style={{ color: 'var(--accent-color)' }}>digital identity</span> and{' '}
+        <span style={{ color: 'var(--accent-color)' }}>verifiable credentials</span> with TypeScript,
+        NestJS and PostgreSQL. I contribute to Credo and the OpenWallet Foundation Labs libraries.
+        Based in{' '}
         <span style={{ color: 'var(--accent-color)' }}>Pune, India</span>.
       </p>
 
       <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginBottom: '3rem' }}>
         <Link
-          href="/projects"
+          href="/open-source"
           style={{
             padding: '0.6rem 1.4rem',
             background: 'var(--accent-color)',
             color: '#000',
+            borderRadius: '4px',
+            fontWeight: 600,
+            fontSize: '0.9rem',
+            transition: 'opacity 0.2s',
+          }}
+        >
+          Open Source
+        </Link>
+        <Link
+          href="/projects"
+          style={{
+            padding: '0.6rem 1.4rem',
+            border: '1px solid var(--accent-color)',
+            color: 'var(--accent-color)',
             borderRadius: '4px',
             fontWeight: 600,
             fontSize: '0.9rem',
@@ -75,7 +91,7 @@ export default function Home() {
         {[
           { value: '4+', label: 'Years Experience' },
           { value: '10+', label: 'Projects Shipped' },
-          { value: '3', label: 'Countries Worked' },
+          { value: '10', label: 'Merged Open Source PRs' },
         ].map((stat) => (
           <div key={stat.label}>
             <div style={{ fontSize: '1.8rem', fontWeight: 700, color: 'var(--accent-color)' }}>
@@ -100,8 +116,8 @@ export default function Home() {
       >
         <div><span style={{ color: 'var(--accent-color)' }}>const</span> dev = {'{'}</div>
         <div>&nbsp;&nbsp;name: <span style={{ color: '#98c379' }}>&quot;Pranav Laygude&quot;</span>,</div>
-        <div>&nbsp;&nbsp;stack: [<span style={{ color: '#98c379' }}>&quot;Node.js&quot;</span>, <span style={{ color: '#98c379' }}>&quot;React&quot;</span>, <span style={{ color: '#98c379' }}>&quot;NestJS&quot;</span>],</div>
-        <div>&nbsp;&nbsp;passion: <span style={{ color: '#98c379' }}>&quot;Building scalable systems&quot;</span>,</div>
+        <div>&nbsp;&nbsp;stack: [<span style={{ color: '#98c379' }}>&quot;TypeScript&quot;</span>, <span style={{ color: '#98c379' }}>&quot;NestJS&quot;</span>, <span style={{ color: '#98c379' }}>&quot;PostgreSQL&quot;</span>],</div>
+        <div>&nbsp;&nbsp;focus: <span style={{ color: '#98c379' }}>&quot;Verifiable credentials&quot;</span>,</div>
         <div>&nbsp;&nbsp;ai: <span style={{ color: '#d19a66' }}>true</span>,</div>
         <div>{'}'}</div>
       </div>

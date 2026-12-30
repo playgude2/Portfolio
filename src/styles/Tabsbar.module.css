@@ -17,15 +17,3 @@
 .tabs::-webkit-scrollbar-thumb {
   background: var(--scrollbar-color);
 }
-
-@media screen and (max-width: 900px) {
-  .tabs {
-    width: 78vw;
-  }
-}
-
-@media screen and (max-width: 600px) {
-  .tabs {
-    width: 100vw;
-  }
-}

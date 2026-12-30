@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { useRouter } from 'next/navigation';
-import { VscFiles, VscAccount, VscCode, VscMail, VscGithubAlt, VscSettings } from 'react-icons/vsc';
+import { VscFiles, VscAccount, VscCode, VscMail, VscGithubAlt, VscGitPullRequest, VscSettings } from 'react-icons/vsc';
 import styles from '@/styles/CommandPalette.module.css';
 
 interface CommandPaletteProps {
@@ -14,6 +14,7 @@ const commands = [
   { label: 'Go to Home', path: '/', Icon: VscFiles },
   { label: 'Go to About', path: '/about', Icon: VscAccount },
   { label: 'Go to Experience', path: '/experience', Icon: VscCode },
+  { label: 'Go to Open Source', path: '/open-source', Icon: VscGitPullRequest },
   { label: 'Go to Skills', path: '/skills', Icon: VscCode },
   { label: 'Go to Projects', path: '/projects', Icon: VscGithubAlt },
   { label: 'Go to Contact', path: '/contact', Icon: VscMail },
